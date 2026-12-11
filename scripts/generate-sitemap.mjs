@@ -20,9 +20,9 @@ const LIVE_ROUTES = [
   { path: '/quest', changefreq: 'monthly', priority: '0.8' },
 ]
 
-// Extract verified circuit photos from packages.ts for Google Image Search discovery
+// Extract verified circuit photos and their alt descriptions from packages.ts
 const packagesSrc = readFileSync(resolve('src/data/packages.ts'), 'utf8')
-const imageMatches = [...packagesSrc.matchAll(/title:\s*'([^']+)'[\s\S]*?image:\s*'([^']+)'/g)]
+const imageMatches = [...packagesSrc.matchAll(/image:\s*'([^']+)'\s*,\s*imageAlt:\s*'([^']+)'/g)]
 const seenImages = new Set(['/images/hero-kanchenjunga.webp'])
 const homeImages = [
   {
@@ -31,10 +31,10 @@ const homeImages = [
   },
 ]
 
-for (const [, title, imgPath] of imageMatches) {
+for (const [, imgPath, imgAlt] of imageMatches) {
   if (!seenImages.has(imgPath)) {
     seenImages.add(imgPath)
-    homeImages.push({ loc: `${BASE_URL}${imgPath}`, title })
+    homeImages.push({ loc: `${BASE_URL}${imgPath}`, title: imgAlt })
   }
 }
 
