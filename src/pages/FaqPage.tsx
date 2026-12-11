@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { toast } from 'sonner'
 import { PageShell } from '../components/PageShell'
 import {
@@ -19,7 +19,8 @@ const QUICK_PROMPTS = [
 ] as const
 
 export function FaqPage() {
-  const [query, setQuery] = useState('')
+  const [searchParams] = useSearchParams()
+  const [query, setQuery] = useState(() => searchParams.get('q') ?? '')
   const [activeCategory, setActiveCategory] = useState<FaqCategoryId>('All')
 
   // Inject SEO / GEO FAQPage JSON-LD for Google & AI search crawlers

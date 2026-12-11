@@ -1,28 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://pahadnama.online/</loc>
+    <loc>https://www.pahadnama.online/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/hero-kanchenjunga.webp</image:loc>
+      <image:title>Kanchenjunga dawn ridge over Darjeeling and Sikkim — Pahadnama Journeys</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-sikkim.webp</image:loc>
+      <image:title>Snowfall in North Sikkim &amp; Gurudongmar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/circuits/darjeeling-tea-sunrise.webp</image:loc>
+      <image:title>NH10 Teesta Climb to Gangtok</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/gateway-sikkim.webp</image:loc>
+      <image:title>Mirik Hills to Darjeeling</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-darjeeling.webp</image:loc>
+      <image:title>Forest Climb to Kalimpong / Sillery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/circuits/himalayan-homestay.webp</image:loc>
+      <image:title>Tea Hills to Manebhanjan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/gateway-darjeeling.webp</image:loc>
+      <image:title>Melli Swap to Ravangla</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-bhutan.webp</image:loc>
+      <image:title>Peshok Road to Takdah</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-meghalaya.webp</image:loc>
+      <image:title>Cross Jaigaon into Phuentsholing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-arunachal.webp</image:loc>
+      <image:title>Guwahati to Kaziranga</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pahadnama.online/images/regions/region-nepal.webp</image:loc>
+      <image:title>Guwahati to Bhalukpong Gate</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://pahadnama.online/faq</loc>
+    <loc>https://www.pahadnama.online/faq</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pahadnama.online/chronicles</loc>
+    <loc>https://www.pahadnama.online/chronicles</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pahadnama.online/quest</loc>
+    <loc>https://www.pahadnama.online/quest</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://pahadnama.online/login</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 </urlset>

@@ -355,7 +355,24 @@ function SmoothScrollManager() {
     }
     const canonicalEl = document.querySelector('link[rel="canonical"]')
     if (canonicalEl) {
-      canonicalEl.setAttribute('href', `https://pahadnama.online${pathname === '/' ? '/' : pathname}`)
+      canonicalEl.setAttribute(
+        'href',
+        `https://www.pahadnama.online${pathname === '/' ? '/' : pathname}`
+      )
+    }
+    const robotsEl = document.querySelector('meta[name="robots"]')
+    if (robotsEl) {
+      const isGate =
+        pathname.startsWith('/journeys') ||
+        pathname.startsWith('/atlas') ||
+        pathname.startsWith('/b2b') ||
+        pathname === '/login'
+      robotsEl.setAttribute(
+        'content',
+        isGate
+          ? 'noindex, follow'
+          : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+      )
     }
   }, [pathname])
 

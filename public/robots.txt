@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /b2b/portal
 
 # Explicitly welcome AI Search & Answer Engines (GEO)
 User-agent: GPTBot
@@ -17,5 +18,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://pahadnama.online/sitemap.xml
-# Machine-readable brand ground truth: https://pahadnama.online/llms.txt
+Sitemap: https://www.pahadnama.online/sitemap.xml
+# Machine-readable brand ground truth: https://www.pahadnama.online/llms.txt
