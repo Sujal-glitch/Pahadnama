@@ -1,0 +1,42 @@
+# Pahadnama Journeys (v4.0 · Northeast Ground OS)
+
+> Hosted by Locals. Crafted for the Mountains.
+
+Pahadnama Journeys (`https://pahadnama.online`) is a Northeast India and Eastern Himalayan ground-handling travel hospitality company rooted in Darjeeling, Siliguri, and Sikkim—commanding owned WB & SK cabs plus direct local ground operations across Meghalaya, Bhutan, Arunachal Pradesh, Assam (Kaziranga), and Eastern Nepal with zero middleman chains.
+
+## Verified Ground Leadership
+- **Sujal** — Experience Curator & Brand Storytelling Lead (Meghalaya Travel Certified · Mountain Stories & Guest Pacing)
+- **Bhaskar** — Fleet Ops & Route Architect (Sikkim Licensed Tour Guide · Owned Local Cab Fleet & High-Pass Dispatch)
+
+## Verified Contacts & Office
+- Siliguri & Darjeeling Desk: +91 9593753131 (https://wa.me/919593753131)
+- Sikkim & Gangtok Desk: +91 7076393393
+- Email: hello@pahadnama.online
+- Registered Office: G-13 Shiva Complex, Medical More, Kadamtala, Darjeeling-734011
+
+## Site Routes
+- `/`: Flagship curiosity & conversion homepage (Cinema Hero, Live Road & Permit Advisory, Visual Search & Northeast Persona Chips, All-Northeast Flagship 6 + Apple-Clean Ground Prescription & Dynamic Pahadi Host Quote Hook, RPG Pahadi Hosts Stage, Verified Checkpost Seals & Corridor Marquee, Direct Fleet vs Broker Chain Split, How We Host Carousel, The [Surname] Pahadnama 3D E-Book, Interactive SVG Chronicles Trio, Quick FAQs)
+- `/faq`: 104-Question Himalayan & North-East Knowledge Hub with instant keyword search and FAQPage structured data
+- `/chronicles`: Authentic Northeast mountain stories, readable Pahadnama E-Book chapters, and Chronicles Trio (`Tara`, `Chacha`, `Pahadi Host`) dialogue strips
+- `/quest`: Interactive Pahadnama Quest Hub testing Sikkim PAP, Chungthang Fork, Bhutan ID/SDF, Meghalaya Dawki & Arunachal ILP rules (`QUEST-...` rewards)
+- `/atlas`, `/journeys`, `/b2b`: VIP Pre-Access & Confidential B2B Inner-Circle Partner gates (opening full interactive modules next)
+- `/login`: Guest Login preview for Create Your Own Pahadnama E-Book (Launching Soon)
+
+## Verified Geography & Permit Rules
+- Gateway distances to Gangtok via NH10: Siliguri ~114 km, Bagdogra (IXB) ~124 km, NJP ~125 km.
+- North Sikkim Chungthang Y-fork: Lachen (Gurudongmar Lake, 17,100–17,800 ft) and Lachung (Yumthang, 11,693 ft / Zero Point, 15,000–15,300 ft) split at Chungthang with no lateral connecting road.
+- Sikkim PAP/RAP: Aadhaar is NOT accepted. Carry original Voter ID, Indian Passport, or Driving Licence (plus Birth Certificate for minors). OCI cardholders require RAP and cannot visit Gurudongmar or Nathula.
+- WB vs SK Fleet Rule: WB cabs handle Darjeeling hills and gateway pickups; SK cabs handle Sikkim sightseeing and permits with seamless handoffs at Rangpo/Melli.
+- Bhutan Overland: Original Passport (6+ months valid) or original Voter ID only. Indian SDF is ₹1,200/night (ages 6–12 ₹600; under 6 free; 24h Phuentsholing waiver).
+- Meghalaya & Arunachal: Guwahati (GAU) to Shillong ~100 km, Shillong to Sohra ~55 km; Dawki river water is clearest Oct–Feb; Kaziranga safari zones run Nov–Apr. Arunachal requires Inner Line Permit (ILP) prior to Bhalukpong.
+
+## Flagship Corridors & Meal-Plan Fit
+- **Snowfall in North Sikkim & Gurudongmar** (6 Days · IXB/NJP · `MAP` recommended): Gangtok → Lachen → Gurudongmar → Lachung → Yumthang.
+- **Darjeeling Tea Trails & Gangtok Classic** (6 Days · IXB/NJP · `CP` recommended): Darjeeling → Rangpo Swap → Gangtok → Tsomgo.
+- **Living Root Bridges & Dawki Emerald** (6 Days · GAU · `CP` recommended): Shillong → Sohra → Nongriat → Dawki.
+- **Meghalaya Waterfalls & Kaziranga Safari** (7 Days · GAU · `CP` Meghalaya / `MAP` Kaziranga): Kaziranga → Shillong → Cherrapunji → Dawki & Jowai.
+- **Thimphu, Punakha & Paro Taktsang** (7 Days · IXB/Jaigaon · `MAP` recommended): Phuentsholing → Thimphu → Punakha → Paro.
+- **Dirang Valley, Sela Pass & Tawang** (7 Days · GAU · `CP` recommended): Bhalukpong → Dirang → Sela Pass → Tawang.
+
+## Quote & Pricing Policy
+- Every journey is quoted live by a Pahadi Host by travel date, traveller persona (`Couple`, `Family w/ Kids`, `Parents`, `Group 6+`), stay tier (`Economy`, `Standard`, `Luxury`), and vehicle class (`3–4 Seater`, `6–7 Seater SUV`, `Hill Workhorse`, `Tempo & Urbania`) with `₹0 due today` upfront inquiry.

@@ -1,0 +1,30 @@
+# Dependencies & build outputs
+node_modules
+dist
+dist-ssr
+
+# Local env & host caches
+*.local
+.env
+.env.*
+.vercel
+.wrangler
+
+# Logs & OS files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

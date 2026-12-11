@@ -1,0 +1,507 @@
+/* hallmark: v2.0.0 | genre: editorial | theme: pahadnama-custom (by request) | signature: Seasonal Kanchenjunga Hero, Interactive Road-Map Package Builder, Direct-Fleet Chain Inspector & Arrival Book */
+/* critique: Built to V2 zero-guesswork contract with bespoke SVG brand library, custom editorial WebPs, and 5-step interactive mountain map builder. */
+/* waive: 54,67,64 — JetBrains Mono 11px uppercase metadata tags kept strictly for altitudes, distances, route codes, and permit tags per GEMINI.md V2 contract. */
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #FAF6EE;
+  --color-parchment-deep: #F2ECE0;
+  --color-forest: #11321B;
+  --color-forest-secondary: #1F4E3D;
+  --color-brass: #B8862D;
+  --color-brass-deep: #8F651D;
+  --color-hairline: #D8D0C0;
+  --color-error: #8B261D;
+
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --color-parchment: #FAF6EE;
+  --color-parchment-deep: #F2ECE0;
+  --color-forest: #11321B;
+  --color-forest-secondary: #1F4E3D;
+  --color-brass: #B8862D;
+  --color-brass-deep: #8F651D;
+  --color-hairline: #D8D0C0;
+  --color-error: #8B261D;
+  --color-backdrop: rgba(17, 50, 27, 0.56);
+  --shadow-book: 0 24px 48px -16px rgba(17, 50, 27, 0.34);
+  --shadow-card: 0 12px 32px -14px rgba(17, 50, 27, 0.14);
+
+  /* Season-reactive mood atmosphere tokens */
+  --season-hero-tint: rgba(184, 134, 45, 0.22);
+  --season-hero-scrim: rgba(17, 50, 27, 0.56);
+  --season-surface-tint: rgba(184, 134, 45, 0.05);
+  --season-glow: rgba(184, 134, 45, 0.24);
+
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  scrollbar-color: var(--color-hairline) var(--color-parchment);
+  scrollbar-width: thin;
+}
+
+html[data-season="winter"] {
+  --color-parchment: #F3F7FA;
+  --color-parchment-deep: #E5EEF4;
+  --color-forest: #0F2923;
+  --color-forest-secondary: #1D4B44;
+  --color-hairline: #C7D6DF;
+  --color-backdrop: rgba(15, 41, 35, 0.6);
+  --season-hero-tint: rgba(190, 224, 240, 0.28);
+  --season-hero-scrim: rgba(14, 36, 42, 0.62);
+  --season-surface-tint: rgba(29, 75, 68, 0.06);
+  --season-glow: rgba(186, 220, 238, 0.28);
+}
+
+html[data-season="spring"] {
+  --color-parchment: #FAF4F0;
+  --color-parchment-deep: #F1E5DF;
+  --color-forest: #12331D;
+  --color-forest-secondary: #22543E;
+  --color-hairline: #DECBC4;
+  --color-backdrop: rgba(18, 51, 29, 0.56);
+  --season-hero-tint: rgba(222, 136, 146, 0.26);
+  --season-hero-scrim: rgba(18, 51, 29, 0.54);
+  --season-surface-tint: rgba(178, 76, 94, 0.05);
+  --season-glow: rgba(222, 136, 146, 0.26);
+}
+
+@layer base {
+  html {
+    scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+    overflow-x: clip;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  body {
+    background-color: var(--color-parchment);
+    color: var(--color-forest);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    word-spacing: normal;
+    letter-spacing: 0;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-forest);
+    color: var(--color-parchment);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brass);
+    outline-offset: 2px;
+    transition: none;
+  }
+
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
+/* Typography utilities */
+.font-display {
+  font-family: var(--font-display);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.font-sans-clean {
+  font-family: var(--font-sans);
+  word-spacing: normal;
+  letter-spacing: 0;
+}
+
+.font-mono-tag {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-measure {
+  max-width: 65ch;
+}
+
+/* Native top-layer <dialog> modal: single scroll container inside, zero double scrollbars */
+dialog.editorial-modal {
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-hairline);
+  border-radius: 14px;
+  background-color: var(--color-parchment);
+  color: var(--color-forest);
+  width: min(calc(100vw - 1.5rem), 44rem);
+  max-width: 100%;
+  max-height: 85vh;
+  overscroll-behavior: contain;
+  box-shadow: 0 24px 56px -18px rgba(17, 50, 27, 0.34);
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-behavior: allow-discrete;
+}
+
+dialog.editorial-modal[open] {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.editorial-modal {
+    transform: translateY(10px) scale(0.98);
+  }
+
+  dialog.editorial-modal[open] {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@starting-style {
+  dialog.editorial-modal[open] {
+    opacity: 0;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    dialog.editorial-modal[open] {
+      transform: translateY(10px) scale(0.98);
+    }
+  }
+}
+
+dialog.editorial-modal::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(17, 50, 27, 0);
+  backdrop-filter: blur(0px);
+  transition-property: background-color, backdrop-filter, display, overlay;
+  transition-duration: 0.24s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.editorial-modal[open]::backdrop {
+  background-color: var(--color-backdrop);
+  backdrop-filter: blur(4px);
+}
+
+@starting-style {
+  dialog.editorial-modal[open]::backdrop {
+    background-color: rgba(17, 50, 27, 0);
+    backdrop-filter: blur(0px);
+  }
+}
+
+/* Gold-foil shimmer sweep on Arrival Book (GPU transform + opacity only) */
+@keyframes pahadnama-foil-shimmer {
+  0% {
+    transform: translate3d(-135%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.38;
+  }
+  55% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.foil-shimmer-band {
+  opacity: 0;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-foil-shimmer 7.5s ease-in-out infinite;
+  }
+}
+
+/* Smooth running advisory ticker (compositor transform only) */
+@keyframes pahadnama-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes pahadnama-marquee-reverse {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.advisory-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-marquee 42s linear infinite;
+  }
+}
+
+.advisory-marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-marquee-reverse 46s linear infinite;
+  }
+}
+
+.advisory-marquee[data-paused="true"] .advisory-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .advisory-marquee:hover .advisory-marquee-track,
+  .advisory-marquee:hover .advisory-marquee-track-reverse,
+  .advisory-marquee:focus-within .advisory-marquee-track,
+  .advisory-marquee:focus-within .advisory-marquee-track-reverse {
+    animation-play-state: paused;
+  }
+}
+
+/* Lenis smooth scroll base (desktop fine pointer only) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Reduced motion guard without jarring 0.001ms forced transitions */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .advisory-marquee-track,
+  .advisory-marquee-track-reverse,
+  .advisory-vertical-track {
+    width: auto;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    animation: none !important;
+  }
+
+  .advisory-marquee-duplicate {
+    display: none;
+  }
+
+  dialog.editorial-modal,
+  dialog.editorial-modal::backdrop {
+    transition-duration: 0.12s;
+  }
+}
+
+/* Peeking trio gentle bobbing animation (GPU transform only) */
+@keyframes pahadnama-peek-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 2px, 0);
+  }
+  50% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+.pahadnama-peek-left {
+  transform-origin: center bottom;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-peek-bob 3.2s ease-in-out infinite;
+  }
+}
+
+.pahadnama-peek-center {
+  transform-origin: center bottom;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-peek-bob 2.9s ease-in-out 0.35s infinite;
+  }
+}
+
+.pahadnama-peek-right {
+  transform-origin: center bottom;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-peek-bob 3.4s ease-in-out 0.7s infinite;
+  }
+}
+
+/* Government-portal style bottom-to-top vertical advisory scroll */
+@keyframes pahadnama-vertical-advisory {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+.advisory-vertical-track {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  animation: pahadnama-vertical-advisory 26s linear infinite;
+}
+
+.advisory-vertical-box:hover .advisory-vertical-track,
+.advisory-vertical-box:focus-within .advisory-vertical-track,
+.advisory-vertical-box[data-paused="true"] .advisory-vertical-track {
+  animation-play-state: paused;
+}
+
+/* Interactive string-hung navbar signboards (pendulum breeze + hover pull) */
+@keyframes pahadnama-signboard-sway {
+  0%,
+  100% {
+    transform: rotate(-0.8deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(0.8deg) translateY(0px);
+  }
+}
+
+.signboard-pendulum {
+  transform-origin: top center;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-signboard-sway 5.2s ease-in-out infinite;
+  }
+}
+
+.group:hover .signboard-pendulum,
+.group:focus-visible .signboard-pendulum {
+  animation-play-state: paused;
+  transform: rotate(0deg) translateY(3px);
+}
+
+/* 1-glance direct path & broken chain dash flow */
+@keyframes pahadnama-flow-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.diagram-flow-line {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-flow-dash 1.8s linear infinite;
+  }
+}
+
+/* Skip layout/paint of offscreen homepage sections until scrolled into range */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+
+/* Clean hidden-scrollbar helper for peeking horizontal carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Apple-style frosted glass surfaces (GPU-light on touch/low-spec phones) */
+.apple-glass-light {
+  background: rgba(250, 246, 238, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 10px 26px -16px rgba(17, 50, 27, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.apple-glass-dark {
+  background: rgba(17, 50, 27, 0.9);
+  border: 1px solid rgba(250, 246, 238, 0.2);
+  box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(250, 246, 238, 0.14);
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  .apple-glass-light {
+    background: rgba(250, 246, 238, 0.8);
+    backdrop-filter: blur(10px) saturate(130%);
+    -webkit-backdrop-filter: blur(10px) saturate(130%);
+  }
+
+  .apple-glass-dark {
+    background: rgba(17, 50, 27, 0.72);
+    backdrop-filter: blur(10px) saturate(130%);
+    -webkit-backdrop-filter: blur(10px) saturate(130%);
+  }
+}
+
+/* AAA Character Selector: living portrait breathing + dynamic sheen sweep */
+@keyframes pahadnama-living-portrait {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0) scale(1.065);
+  }
+}
+
+.living-portrait-idle {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pahadnama-living-portrait 4.6s ease-in-out infinite;
+  }
+}
+
+.character-sheen-sweep {
+  transform: translate3d(-140%, 0, 0) skewX(-20deg);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+  opacity: 0;
+}
+
+.group:hover .character-sheen-sweep,
+.group[data-selected="true"] .character-sheen-sweep {
+  transform: translate3d(220%, 0, 0) skewX(-20deg);
+  opacity: 0.42;
+}
+
+.hud-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(216, 208, 192, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 208, 192, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

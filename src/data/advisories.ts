@@ -1,0 +1,16 @@
+export const ADVISORIES: readonly string[] = [
+  'Meghalaya Dawki Clarity: Umngot emerald water shines clearest Oct–Feb (GAU → Shillong ~100 km).',
+  'Sikkim PAP/RAP: Original Voter ID, Passport, or Driving Licence only (Aadhaar is not accepted).',
+  'Bhutan Overland: Original Passport (6+ months valid) or Voter ID only; Indian SDF ₹1,200/night.',
+  'Arunachal Tawang: Inner Line Permit (ILP) pre-filed prior to Bhalukpong gate & Sela Pass.',
+  'North Sikkim: Lachen and Lachung split separately at Chungthang with no lateral road between valleys.',
+  'WB vs SK Fleet Rule: Owned WB & SK cabs coordinate seamless swaps at Rangpo/Melli with zero drama.',
+  'Nathula & Zero Point: Optional high-pass extensions confirmed per travel date, army pass & weather.',
+  'Kaziranga & Meghalaya: Jeep & Elephant safaris run Nov–Apr alongside Shillong, Sohra & Krang Suri.',
+  'Gateway distances to Gangtok: Siliguri ~114 km, Bagdogra (IXB) ~124 km, NJP ~125 km via NH10.',
+  'OCI Cardholders in Sikkim require Restricted Area Permits; Gurudongmar & Nathula remain off-limits.',
+  'NH10 Backup Route: When Sevoke–Rangpo faces monsoon rockfall, routes shift via Lava & Algarah.',
+  'Minors travelling to Sikkim require a Govt ID plus an original or verified Birth Certificate.',
+  'Nepal overland via Panitanki–Kakarbhitta pairs seamlessly with Darjeeling and Mirik hills.',
+  'Every Pahadnama journey runs direct on our owned & local Northeast ground fleet with zero broker chains.',
+] as const
